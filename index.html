@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="icon" href="./assets/logo.png" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=login"
+    />
+  </head>
+  <body>
+    <div class="main">
+      <div class="sidebar">
+        <div class="nav">
+          <div class="nav-option" style="opacity: 1">
+            <i class="fa-solid fa-house"></i>
+            <a href="#">Home</a>
+          </div>
+          <div class="nav-option">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <a href="#">Search</a>
+          </div>
+        </div>
+        <div class="library">
+          <div class="options">
+            <div class="lib-option nav-option">
+              <img src="./assets/library_icon.png" />
+              <a href="#">Your Library</a>
+            </div>
+            <div class="icons">
+              <i class="fa-solid fa-plus"></i>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+          <div class="lib-box">
+            <div class="box">
+              <p class="box-p1">Create Your First Playlist</p>
+              <p class="box-p2">It's easy, we'll help you</p>
+              <button class="badge">Create Playlist</button>
+            </div>
+            <div class="box">
+              <p class="box-p1">Let's find some podcasts to follow</p>
+              <p class="box-p2">We'll keep you updated on new episodes</p>
+              <button class="badge">Browse podcasts</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="main-content">
+        <div class="sticky-nav">
+          <div class="sticky-nav-icons">
+            <img src="./assets/backward_icon.png" />
+            <img src="./assets/forward_icon.png" class="hide" />
+          </div>
+          <div class="sticky-nav-options">
+            <button class="badge nav-item hide">Explore Premium</button>
+            <button class="badge nav-item dark-badge">
+              <i class="fa-regular fa-circle-down" style="margin-right: 5px"></i
+              >Install App
+            </button>
+            <button
+              class="badge nav-item"
+              onclick="window.location.href='signup1.html'"
+            >
+              Sign up
+            </button>
+            <button
+              class="badge nav-item"
+              onclick="window.location.href='login.html'"
+            >
+              Login in
+            </button>
+            <i class="fa-regular fa-user nav-item"></i>
+          </div>
+        </div>
+        <h2>Recently Played</h2>
+        <div class="cards-container">
+          <div class="card">
+            <img src="./assets/card1img.jpeg" class="card-img" />
+            <p class="card-title">Top 50 - Global</p>
+            <p class="card-info">Your daily upadtes of the most played...</p>
+            <div class="play-button">
+              <img src="./assets/player_icon3.png" alt="Play" />
+            </div>
+          </div>
+          <div class="card">
+            <img src="./assets/card4img.jpeg" class="card-img" />
+            <p class="card-title">Top 20 - Global</p>
+            <p class="card-info">Yor daily upadtes of the most played...</p>
+            <div class="play-button">
+              <img src="./assets/player_icon3.png" alt="Play" />
+            </div>
+          </div>
+        </div>
+        <h2>Trending now near you</h2>
+        <div class="cards-container">
+          <div class="card">
+            <img src="./assets/card2img.jpeg" class="card-img" />
+            <p class="card-title">Top 50 - Global</p>
+            <p class="card-info">Mahiye jinna sohna</p>
+            <div class="play-button">
+              <img src="./assets/player_icon3.png" alt="Play" />
+            </div>
+          </div>
+          <div class="card">
+            <img src="./assets/card3img.jpeg" class="card-img" />
+            <p class="card-title">Top 50 - Global</p>
+            <p class="card-info">Mere pass tum ho</p>
+            <div class="play-button">
+              <a href="" target="_blank">
+                <img src="./assets/player_icon3.png" alt="Play" />
+              </a>
+            </div>
+          </div>
+          <div class="card">
+            <img src="./assets/card4img.jpeg" class="card-img" />
+            <p class="card-title">Top 50 - Global</p>
+            <p class="card-info">alter ego naa ready</p>
+            <div class="play-button">
+              <img src="./assets/player_icon3.png" alt="Play" />
+            </div>
+          </div>
+          <div class="card">
+            <img src="./assets/card3img.jpeg" class="card-img" />
+            <p class="card-title">Top 50 - Global</p>
+            <p class="card-info">Mere pass ho tum</p>
+            <p></p>
+            <div class="play-button">
+              <img src="./assets/player_icon3.png" alt="Play" />
+            </div>
+          </div>
+          <div class="card">
+            <img src="./assets/card4img.jpeg" class="card-img" />
+            <p class="card-title">Top 50 - Global</p>
+            <p class="card-info">Your daily upadtes of the most played...</p>
+            <div class="play-button">
+              <img src="./assets/player_icon3.png" alt="Play" />
+            </div>
+          </div>
+          <div class="card">
+            <img src="./assets/card2img.jpeg" class="card-img" />
+            <p class="card-title">Top 50 - Global</p>
+            <p class="card-info">Your daily upadtes of the most played...</p>
+            <div class="play-button">
+              <img src="./assets/player_icon3.png" alt="Play" />
+            </div>
+          </div>
+        </div>
+        <h2>Featured Charts</h2>
+        <div class="cards-container">
+          <div class="card">
+            <img src="./assets/card5img.jpeg" class="card-img" />
+            <p class="card-title">Top Songs - Global</p>
+            <p class="card-info">Your daily upadtes of the most played...</p>
+            <div class="play-button">
+              <img src="./assets/player_icon3.png" alt="Play" />
+            </div>
+          </div>
+          <div class="card">
+            <img src="./assets/card6img.jpeg" class="card-img" />
+            <p class="card-title">Top Songs - India</p>
+            <p class="card-info">Your daily upadtes of the most played...</p>
+            <div class="play-button">
+              <img src="./assets/player_icon3.png" alt="Play" />
+            </div>
+          </div>
+          <div class="card">
+            <img src="./assets/card1img.jpeg" class="card-img" />
+            <p class="card-title">Top 50 - Global</p>
+            <p class="card-info">Your daily upadtes of the most played...</p>
+            <div class="play-button">
+              <img src="./assets/player_icon3.png" alt="Play" />
+            </div>
+          </div>
+        </div>
+        <br /><br /><br />
+        <hr />
+        <!-- Footer -->
+        <footer class="spotify-footer">
+          <div class="footer-container">
+            <!-- Company -->
+            <div class="footer-column">
+              <h4>Company</h4>
+              <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Jobs</a></li>
+                <li><a href="#">For the Record</a></li>
+              </ul>
+            </div>
+
+            <!-- Communities -->
+            <div class="footer-column">
+              <h4>Communities</h4>
+              <ul>
+                <li><a href="#">For Artists</a></li>
+                <li><a href="#">Developers</a></li>
+                <li><a href="#">Advertising</a></li>
+                <li><a href="#">Investors</a></li>
+                <li><a href="#">Vendors</a></li>
+              </ul>
+            </div>
+
+            <!-- Useful Links -->
+            <div class="footer-column">
+              <h4>Useful links</h4>
+              <ul>
+                <li><a href="#">Support</a></li>
+                <li><a href="#">Free Mobile App</a></li>
+                <li><a href="#">Popular by Country</a></li>
+                <li><a href="#">Import your music</a></li>
+              </ul>
+            </div>
+
+            <!-- Spotify Plans -->
+            <div class="footer-column">
+              <h4>Spotify Plans</h4>
+              <ul>
+                <li><a href="#">Premium Individual</a></li>
+                <li><a href="#">Premium Duo</a></li>
+                <li><a href="#">Premium Family</a></li>
+                <li><a href="#">Premium Student</a></li>
+                <li><a href="#">Spotify Free</a></li>
+              </ul>
+            </div>
+
+            <!-- Social Icons -->
+            <div class="footer-socials">
+              <a href="https://www.instagram.com/amresh___2004/"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="https://github.com/Amresh2004"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+              <a href="https://www.facebook.com/amresh.warad.50"
+                ><i class="fa-brands fa-facebook"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p>© 2025 Spotify AB</p>
+          </div>
+        </footer>
+      </div>
+      <div class="music-player">
+        <div class="album">
+          <div class="album-info">
+            <img src="./controls img/album_picture.jpeg" class="album-img" />
+            <div class="album-details">
+              <div class="album-title">Daynight</div>
+              <div class="album-artist">David Kumar</div>
+            </div>
+            <div class="album-icons">
+              <img src="./controls img/album_icon1.png" class="album-icon" />
+              <img
+                src="./controls img/album_icon2.png"
+                class="album-icon"
+                style="height: 2rem; margin-left: 0.75rem"
+              />
+            </div>
+          </div>
+        </div>
+        <div class="player">
+          <div class="player-controls">
+            <img src="./assets/player_icon1.png" class="player-control-icon" />
+            <img src="./assets/player_icon2.png" class="player-control-icon" />
+            <img
+              src="./assets/player_icon3.png"
+              class="player-control-icon"
+              style="opacity: 1; height: 2rem"
+            />
+            <img src="./assets/player_icon4.png" class="player-control-icon" />
+            <img src="./assets/player_icon5.png" class="player-control-icon" />
+          </div>
+          <div class="playback-bar">
+            <span class="curr-time">00:00</span>
+            <input
+              type="range"
+              min="0"
+              max="100"
+              class="progress-bar"
+              step="1"
+            />
+            <span class="tot-time">3:33</span>
+          </div>
+        </div>
+        <div class="controls">
+          <img src="./controls img/controls_icon1.png" />
+          <img src="./controls img/controld_icon2.png" />
+          <img src="./controls img/controls_icon3.png" />
+          <img src="./controls img/controls_icon4.png" />
+          <img src="./controls img/controls_icon5.png" />
+          <label for="customRange1" class="form-label"></label>
+          <input type="range" class="form-range" id="customRange1" />
+        </div> 
+      </div>
+    </div>
+  </body>
+</html>

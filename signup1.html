@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify Sign Up</title>
+    <link rel="stylesheet" href="style1.css" />
+    <link rel="icon" href="./assets/logo.png" />
+  </head>
+  <body>
+    <div class="login-box">
+      <!-- Logo -->
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/2/26/Spotify_logo_with_text.svg"
+        alt="Spotify Logo"
+        class="logo"
+      />
+
+      <!-- Signup Form -->
+      <form action="signup.php" method="post">
+        <label for="name">Enter Name:</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your full name"
+          required
+        />
+
+        <label for="email">Email Address:</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+        />
+
+        <label for="password">Password:</label>
+        <div class="password-wrapper">
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Create a password"
+            required
+          />
+          <span
+            class="toggle-password"
+            onclick="togglePassword('password', this)"
+            >👁</span
+          >
+        </div>
+
+        <label for="confirm-password">Confirm Password:</label>
+        <div class="password-wrapper">
+          <input
+            type="password"
+            id="confirm-password"
+            name="confirm-password"
+            placeholder="Confirm password"
+            required
+          />
+          <span
+            class="toggle-password"
+            onclick="togglePassword('confirm-password', this)"
+            >👁</span
+          >
+        </div>
+
+        <button type="submit">SIGN UP</button>
+      </form>
+
+      <!-- Links -->
+      <div class="links">
+        <a href="login.html" class="forgot">Already have an account? Log In</a>
+      </div>
+    </div>
+
+    <!-- Toggle Password Script -->
+    <script>
+      // Toggle password visibility
+      function togglePassword(id, element) {
+        const input = document.getElementById(id);
+        if (input.type === "password") {
+          input.type = "text";
+          element.textContent = "🐼"; // change icon
+        } else {
+          input.type = "password";
+          element.textContent = "👁"; // change back
+        }
+      }
+    </script>
+  </body>
+</html>

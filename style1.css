@@ -1,0 +1,171 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Elegant Spotify-style gradient */
+  background: linear-gradient(135deg, #191414 0%, #1db954 50%, #121212 100%);
+}
+
+/* Login box */
+.login-box {
+  background: rgba(0, 0, 0, 0.85);
+  padding: 40px 35px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  width: 380px;
+  box-shadow: 10px 20px 30px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(7px);
+  animation: fadeIn 0.1s ease-in-out;
+}
+
+/* Logo */
+.logo {
+  width: 140px;
+  margin-bottom: 25px;
+}
+
+/* Labels and headings */
+label {
+  display: block;
+  text-align: left;
+  font-size: 16px;
+  margin: 15px 0 6px;
+  color: #ccc;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 25px;
+  border: 1px solid #333;
+  outline: none;
+  background: #1e1e1e;
+  color: white;
+  font-size: 14px;
+  transition: border 0.3s, background 0.3s;
+}
+
+input:focus {
+  border: 1px solid #21ba84;
+  background: #2b2b2b;
+}
+
+/* Button */
+button {
+  background: #00e650;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 25px;
+  width: 100%;
+  font-weight: bold;
+  font-size: 15px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.1s;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #17a44a;
+  transform: scale(1.02);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Links */
+.links {
+  margin-top: 15px;
+}
+
+.forgot,
+.signup {
+  font-size: 14px;
+  display: block;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.forgot {
+  color: #ccc;
+}
+
+.forgot:hover {
+  color: #fff;
+}
+
+.signup {
+  font-weight: bold;
+  color: #1db954;
+}
+
+.signup:hover {
+  color: #17a44a;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Password field wrapper */
+.password-wrapper {
+  position: relative;
+  width: 100%;
+}
+.password-wrapper input {
+  width: 100%;
+  padding-right: 40px; /* space for the eye icon */
+}
+.toggle-password {
+  position: absolute;
+  top: 35%;
+  right: 12px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+  color: #aaa;
+  transition: color 0.3s;
+}
+.toggle-password:hover {
+  color: #fff;
+}
+.glass {
+  background: rgba(255, 255, 255, 0.1); /* transparent white */
+  backdrop-filter: blur(12px); /* frosted glass blur */
+  -webkit-backdrop-filter: blur(12px); /* Safari support */
+  border-radius: 15px; /* rounded corners */
+  padding: 25px;
+  margin: 30px auto;
+  max-width: 900px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.2); /* subtle border */
+}
+.gradient-text {
+  font-size: 38px;
+  font-weight: bold;
+  background: linear-gradient(270deg, #ff4d4d, #ff9900, #00ccff, #ff00ff);
+  background-size: 800% 800%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientAnimation 8s ease infinite;
+}
